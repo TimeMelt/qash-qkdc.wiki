@@ -2,4 +2,4 @@
 ### quantum hashing/key-derivation circuits
 - [Device Support](Devices)
 - [Use Cases](Uses)
-- [How it Works](How It Works)
+- [How it Works](Functionality)
