@@ -8,6 +8,7 @@ These circuits take a string of characters as input and output an array of float
 4. if pepper is defined, then quantum machine state is set to pepper values, otherwise superposition is set for each wire
 5. converted input is passed through quantum circuit 
 6. variance is measured across each qubit/wire
+    - if desired gradient for qubit/wire outputs is calculated (before step 7)
 7. array of variance measurements is processed into hex or base64
 
 ### Superconductor
