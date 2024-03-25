@@ -9,9 +9,8 @@ quantum hashing/key-derivation circuits
 - [How it Works](Functionality)
 - [Credits](Credits)
 
-#### *Security Note*: these circuits are not battle tested in any capacity and therefore unverified to be cryptographically secure, or programmatically useful in any manner
-- If anyone wants to benchmark and/or pentest these circuits feel free to do so
-- any feedback related to improving these circuits security and/or usability is highly appreciated
+#### *Security Note*: 
+- these circuits are not battle tested in any capacity and therefore unverified to be cryptographically secure, or programmatically useful in any manner
 
 #### General Notes:
 - this notebook was created using python v3.11
