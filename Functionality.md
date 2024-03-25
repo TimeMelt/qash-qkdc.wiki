@@ -1,5 +1,5 @@
-## How it Works
-### Overview
+### How it Works
+#### Overview
 These circuits take a string of characters as input and output an array of float values
 
 1. characters in string are converted to integers (unicode)
@@ -11,14 +11,14 @@ These circuits take a string of characters as input and output an array of float
     - if desired gradient for qubit/wire outputs is calculated (before step 7)
 7. array of variance measurements is processed into hex or base64
 
-### Superconductor
+#### Superconductor
 - quantum operations used
   - angle embed or superposition (based on existence of pepper value)
   - x,y,z qubit rotations (multiple times)
   - single excitation 
   - strong entanglement layer
 
-### Photonic
+#### Photonic
 - best with fock based backend (partial support for gaussian backends)
   - for proper gaussian implementation use [GausQash](https://github.com/TimeMelt/GausQash)
 - quantum operations used
