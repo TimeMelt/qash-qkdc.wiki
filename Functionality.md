@@ -1,4 +1,3 @@
-### How it Works
 #### Overview
 These circuits take a string of characters as input and output an array of float values
 
