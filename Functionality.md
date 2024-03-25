@@ -20,6 +20,7 @@ These circuits take a string of characters as input and output an array of float
 
 ### Photonic
 - best with fock based backend (partial support for gaussian backends)
+  - for proper gaussian implementation use [GausQash](https://github.com/TimeMelt/GausQash)
 - quantum operations used
   - coherent state prep
   - set thermal state
