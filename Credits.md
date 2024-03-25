@@ -1,4 +1,3 @@
-### Credits:
 - quantum libraries provided by [PennyLane](https://github.com/PennyLaneAI/pennylane): 
   - [pennylane research paper](https://arxiv.org/abs/1811.04968): 
 
