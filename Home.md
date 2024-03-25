@@ -1,3 +1,6 @@
+<br>
+<p align='center'><img src="https://github.com/TimeMelt/qash-qkdc/blob/main/img/qash.png" width="250"></p>
+
 # Qash-QKDC Wiki
 quantum hashing/key-derivation circuits
 <br>
