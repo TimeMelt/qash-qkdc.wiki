@@ -1,4 +1,4 @@
-## Possible Uses
+### Possible Uses
 - one-way hashing
 - key-derivation
 - key generation 
