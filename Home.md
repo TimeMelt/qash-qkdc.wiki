@@ -7,6 +7,7 @@ quantum hashing/key-derivation circuits
 <br>
 [![qash-qkdc-ui](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://qkdc-ui.streamlit.app/)
 #### Index
+- [General Details](Details)
 - [Device Support](Devices)
 - [Use Cases](Uses)
 - [How it Works](Functionality)
