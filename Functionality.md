@@ -1,5 +1,6 @@
 #### Overview
-These circuits take a string of characters as input and output an array of float values
+- quantum operations are used to calculate output (hashes, keys, signatures, etc.)
+- takes a string of characters as input and output an array of float values
 
 1. characters in string are converted to integers (unicode)
 2. extra padding is applied if desired
