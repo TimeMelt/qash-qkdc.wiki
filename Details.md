@@ -1,0 +1,29 @@
+#### General Details
+- outputs are variable in length based on input string length
+  - padding option can be used to make output lengths consistent
+- outputs can be processed in single or double precision
+  - single precision: shorter hash length
+  - double precision: longer hash length
+- pepper is an array of values for setting the initial quantum machine state
+  - using different pepper values can yield different outputs
+  - if using pepper, pepper must be same length as there are qubits being used
+  - if no pepper is used, then
+    - superconductor: superposition is set for each qubit
+    - photonic: array of 0's with length equal to qubit number
+- determinism is based on number of shots
+  - shots=None or shots=0 allows deterministic output
+  - shots >= 1 allows non-deterministic output
+  - deterministic
+    - each input leads to same output every run
+    - requires shots=None and backend to support state-vector mode
+    - only works with simulators, QPUs currently do not support state-vector
+  - non-deterministic
+    - same input does not lead to same output for each run
+    - when using physical/real hardware, this is only functionality supported
+    - true randomness is not available when using simulators (psuedorandom)
+- gradient calculation
+  - calculate gradient of quantum circuit output
+  - generate multiple unique keys/hashes using 1 circuit execution
+  - less possibility for hash collisions
+  - useful for key-derivation
+  - very difficult to reverse without original (pre-gradient) values
