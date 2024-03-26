@@ -17,6 +17,7 @@ quantum hashing/key-derivation circuits
 - these circuits are not battle tested in any capacity and therefore unverified to be cryptographically secure, or programmatically useful in any manner
 
 #### Notes
+- this codebase demonstrates a proof of concept for using quantum operations to hash data in a cryptographically secure manner
 - this notebook was created using python v3.11
 - These circuits are not particularly fast in runtime (due to the nature of computations being executed)
 - in order to help with the preformance drag and to allow execution on different device types, the JAX python library is used
